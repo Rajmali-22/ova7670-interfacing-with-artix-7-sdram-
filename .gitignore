@@ -1,0 +1,22 @@
+# Vivado Project Files
+*.jou
+*.log
+*.pb
+*.vdi
+*.vds
+*.str
+*.backup.jou
+*.backup.vdi
+*.backup.vds
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.srcs/utils_1/
+*.gen/
+.Xil/
+
+# Temp files
+*.tmp
+*.temp
