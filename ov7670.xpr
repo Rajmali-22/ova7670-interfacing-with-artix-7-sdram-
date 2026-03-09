@@ -4,7 +4,7 @@
 <!-- Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.                   -->
 <!-- Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.   -->
 
-<Project Product="Vivado" Version="7" Minor="68" Path="C:/Users/rajma/Desktop/verilog/ova7670/angelo/angelo.xpr">
+<Project Product="Vivado" Version="7" Minor="68" Path="C:/Users/rajma/Desktop/verilog/ova7670/angelo/ov7670.xpr">
   <DefaultLaunch Dir="$PRUNDIR"/>
   <Configuration>
     <Option Name="Id" Val="f87fa66fd87f4e72bc7d728abe514a0a"/>
@@ -87,9 +87,9 @@
     <Option Name="LocalIPRepoLeafDirName" Val="ip_repo"/>
   </Configuration>
   <FileSets Version="1" Minor="32">
-    <FileSet Name="sources_1" Type="DesignSrcs" RelSrcDir="$PSRCDIR/sources_1" RelGenDir="$PGENDIR/sources_1">
+    <FileSet Name="sources_1" Type="DesignSrcs" RelSrcDir="main_ov7670_src/sources_1" RelGenDir="$PGENDIR/sources_1">
       <Filter Type="Srcs"/>
-      <File Path="$PSRCDIR/sources_1/imports/src/asyn_fifo.v">
+      <File Path="main_ov7670_src/sources_1/imports/src/asyn_fifo.v">
         <FileInfo>
           <Attr Name="ImportPath" Val="$PPRDIR/../../../../Downloads/FPGA_OV7670_Camera_Interface-main/FPGA_OV7670_Camera_Interface-main/src/asyn_fifo.v"/>
           <Attr Name="ImportTime" Val="1773042563"/>
@@ -98,7 +98,7 @@
           <Attr Name="UsedIn" Val="simulation"/>
         </FileInfo>
       </File>
-      <File Path="$PSRCDIR/sources_1/imports/src/camera_interface.v">
+      <File Path="main_ov7670_src/sources_1/imports/src/camera_interface.v">
         <FileInfo>
           <Attr Name="ImportPath" Val="$PPRDIR/../../../../Downloads/FPGA_OV7670_Camera_Interface-main/FPGA_OV7670_Camera_Interface-main/src/camera_interface.v"/>
           <Attr Name="ImportTime" Val="1773042563"/>
@@ -107,7 +107,7 @@
           <Attr Name="UsedIn" Val="simulation"/>
         </FileInfo>
       </File>
-      <File Path="$PSRCDIR/sources_1/imports/src/dcm_165MHz.v">
+      <File Path="main_ov7670_src/sources_1/imports/src/dcm_165MHz.v">
         <FileInfo>
           <Attr Name="ImportPath" Val="$PPRDIR/../../../../Downloads/FPGA_OV7670_Camera_Interface-main/FPGA_OV7670_Camera_Interface-main/src/dcm_165MHz.v"/>
           <Attr Name="ImportTime" Val="1773042563"/>
@@ -116,7 +116,7 @@
           <Attr Name="UsedIn" Val="simulation"/>
         </FileInfo>
       </File>
-      <File Path="$PSRCDIR/sources_1/imports/src/dcm_24MHz.v">
+      <File Path="main_ov7670_src/sources_1/imports/src/dcm_24MHz.v">
         <FileInfo>
           <Attr Name="ImportPath" Val="$PPRDIR/../../../../Downloads/FPGA_OV7670_Camera_Interface-main/FPGA_OV7670_Camera_Interface-main/src/dcm_24MHz.v"/>
           <Attr Name="ImportTime" Val="1773042563"/>
@@ -125,7 +125,7 @@
           <Attr Name="UsedIn" Val="simulation"/>
         </FileInfo>
       </File>
-      <File Path="$PSRCDIR/sources_1/imports/src/dcm_25MHz.v">
+      <File Path="main_ov7670_src/sources_1/imports/src/dcm_25MHz.v">
         <FileInfo>
           <Attr Name="ImportPath" Val="$PPRDIR/../../../../Downloads/FPGA_OV7670_Camera_Interface-main/FPGA_OV7670_Camera_Interface-main/src/dcm_25MHz.v"/>
           <Attr Name="ImportTime" Val="1773042563"/>
@@ -134,7 +134,7 @@
           <Attr Name="UsedIn" Val="simulation"/>
         </FileInfo>
       </File>
-      <File Path="$PSRCDIR/sources_1/imports/src/debounce_explicit.v">
+      <File Path="main_ov7670_src/sources_1/imports/src/debounce_explicit.v">
         <FileInfo>
           <Attr Name="ImportPath" Val="$PPRDIR/../../../../Downloads/FPGA_OV7670_Camera_Interface-main/FPGA_OV7670_Camera_Interface-main/src/debounce_explicit.v"/>
           <Attr Name="ImportTime" Val="1773042563"/>
@@ -143,7 +143,7 @@
           <Attr Name="UsedIn" Val="simulation"/>
         </FileInfo>
       </File>
-      <File Path="$PSRCDIR/sources_1/imports/src/i2c_top.v">
+      <File Path="main_ov7670_src/sources_1/imports/src/i2c_top.v">
         <FileInfo>
           <Attr Name="ImportPath" Val="$PPRDIR/../../../../Downloads/FPGA_OV7670_Camera_Interface-main/FPGA_OV7670_Camera_Interface-main/src/i2c_top.v"/>
           <Attr Name="ImportTime" Val="1773042563"/>
@@ -152,7 +152,7 @@
           <Attr Name="UsedIn" Val="simulation"/>
         </FileInfo>
       </File>
-      <File Path="$PSRCDIR/sources_1/imports/src/sdram_controller.v">
+      <File Path="main_ov7670_src/sources_1/imports/src/sdram_controller.v">
         <FileInfo>
           <Attr Name="ImportPath" Val="$PPRDIR/../../../../Downloads/FPGA_OV7670_Camera_Interface-main/FPGA_OV7670_Camera_Interface-main/src/sdram_controller.v"/>
           <Attr Name="ImportTime" Val="1773042563"/>
@@ -161,7 +161,7 @@
           <Attr Name="UsedIn" Val="simulation"/>
         </FileInfo>
       </File>
-      <File Path="$PSRCDIR/sources_1/imports/src/sdram_interface.v">
+      <File Path="main_ov7670_src/sources_1/imports/src/sdram_interface.v">
         <FileInfo>
           <Attr Name="ImportPath" Val="$PPRDIR/../../../../Downloads/FPGA_OV7670_Camera_Interface-main/FPGA_OV7670_Camera_Interface-main/src/sdram_interface.v"/>
           <Attr Name="ImportTime" Val="1773042563"/>
@@ -170,7 +170,7 @@
           <Attr Name="UsedIn" Val="simulation"/>
         </FileInfo>
       </File>
-      <File Path="$PSRCDIR/sources_1/imports/src/vga_core.v">
+      <File Path="main_ov7670_src/sources_1/imports/src/vga_core.v">
         <FileInfo>
           <Attr Name="ImportPath" Val="$PPRDIR/../../../../Downloads/FPGA_OV7670_Camera_Interface-main/FPGA_OV7670_Camera_Interface-main/src/vga_core.v"/>
           <Attr Name="ImportTime" Val="1773042563"/>
@@ -179,7 +179,7 @@
           <Attr Name="UsedIn" Val="simulation"/>
         </FileInfo>
       </File>
-      <File Path="$PSRCDIR/sources_1/imports/src/vga_interface.v">
+      <File Path="main_ov7670_src/sources_1/imports/src/vga_interface.v">
         <FileInfo>
           <Attr Name="ImportPath" Val="$PPRDIR/../../../../Downloads/FPGA_OV7670_Camera_Interface-main/FPGA_OV7670_Camera_Interface-main/src/vga_interface.v"/>
           <Attr Name="ImportTime" Val="1773042563"/>
@@ -188,7 +188,7 @@
           <Attr Name="UsedIn" Val="simulation"/>
         </FileInfo>
       </File>
-      <File Path="$PSRCDIR/sources_1/imports/src/top_module.v">
+      <File Path="main_ov7670_src/sources_1/imports/src/top_module.v">
         <FileInfo>
           <Attr Name="ImportPath" Val="$PPRDIR/../../../../Downloads/FPGA_OV7670_Camera_Interface-main/FPGA_OV7670_Camera_Interface-main/src/top_module.v"/>
           <Attr Name="ImportTime" Val="1773042563"/>
@@ -203,20 +203,20 @@
         <Option Name="TopAutoSet" Val="TRUE"/>
       </Config>
     </FileSet>
-    <FileSet Name="constrs_1" Type="Constrs" RelSrcDir="$PSRCDIR/constrs_1" RelGenDir="$PGENDIR/constrs_1">
+    <FileSet Name="constrs_1" Type="Constrs" RelSrcDir="main_ov7670_src/constrs_1" RelGenDir="$PGENDIR/constrs_1">
       <Filter Type="Constrs"/>
-      <File Path="$PSRCDIR/constrs_1/new/constarin.xdc">
+      <File Path="main_ov7670_src/constrs_1/new/constarin.xdc">
         <FileInfo>
           <Attr Name="UsedIn" Val="synthesis"/>
           <Attr Name="UsedIn" Val="implementation"/>
         </FileInfo>
       </File>
       <Config>
-        <Option Name="TargetConstrsFile" Val="$PSRCDIR/constrs_1/new/constarin.xdc"/>
+        <Option Name="TargetConstrsFile" Val="main_ov7670_src/constrs_1/new/constarin.xdc"/>
         <Option Name="ConstrsType" Val="XDC"/>
       </Config>
     </FileSet>
-    <FileSet Name="sim_1" Type="SimulationSrcs" RelSrcDir="$PSRCDIR/sim_1" RelGenDir="$PGENDIR/sim_1">
+    <FileSet Name="sim_1" Type="SimulationSrcs" RelSrcDir="main_ov7670_src/sim_1" RelGenDir="$PGENDIR/sim_1">
       <Filter Type="Srcs"/>
       <Config>
         <Option Name="DesignMode" Val="RTL"/>
@@ -236,9 +236,9 @@
         <Option Name="CosimElf" Val=""/>
       </Config>
     </FileSet>
-    <FileSet Name="utils_1" Type="Utils" RelSrcDir="$PSRCDIR/utils_1" RelGenDir="$PGENDIR/utils_1">
+    <FileSet Name="utils_1" Type="Utils" RelSrcDir="main_ov7670_src/utils_1" RelGenDir="$PGENDIR/utils_1">
       <Filter Type="Utils"/>
-      <File Path="$PSRCDIR/utils_1/imports/synth_1/top_module.dcp">
+      <File Path="main_ov7670_src/utils_1/imports/synth_1/top_module.dcp">
         <FileInfo>
           <Attr Name="UsedIn" Val="synthesis"/>
           <Attr Name="UsedIn" Val="implementation"/>
@@ -270,7 +270,7 @@
     </Simulator>
   </Simulators>
   <Runs Version="1" Minor="22">
-    <Run Id="synth_1" Type="Ft3:Synth" SrcSet="sources_1" Part="xc7a35tftg256-1" ConstrsSet="constrs_1" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="true" IncrementalCheckpoint="$PSRCDIR/utils_1/imports/synth_1/top_module.dcp" WriteIncrSynthDcp="false" State="current" Dir="$PRUNDIR/synth_1" IncludeInArchive="true" IsChild="false" AutoIncrementalDir="$PSRCDIR/utils_1/imports/synth_1" AutoRQSDir="$PSRCDIR/utils_1/imports/synth_1" ParallelReportGen="true">
+    <Run Id="synth_1" Type="Ft3:Synth" SrcSet="sources_1" Part="xc7a35tftg256-1" ConstrsSet="constrs_1" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="true" IncrementalCheckpoint="main_ov7670_src/utils_1/imports/synth_1/top_module.dcp" WriteIncrSynthDcp="false" State="current" Dir="$PRUNDIR/synth_1" IncludeInArchive="true" IsChild="false" AutoIncrementalDir="main_ov7670_src/utils_1/imports/synth_1" AutoRQSDir="main_ov7670_src/utils_1/imports/synth_1" ParallelReportGen="true">
       <Strategy Version="1" Minor="2">
         <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2024"/>
         <Step Id="synth_design"/>
@@ -280,7 +280,7 @@
       <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
       <RQSFiles/>
     </Run>
-    <Run Id="impl_1" Type="Ft2:EntireDesign" Part="xc7a35tftg256-1" ConstrsSet="constrs_1" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" State="current" Dir="$PRUNDIR/impl_1" SynthRun="synth_1" IncludeInArchive="true" IsChild="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/impl_1" LaunchOptions="-jobs 16 " AutoRQSDir="$PSRCDIR/utils_1/imports/impl_1" ParallelReportGen="true">
+    <Run Id="impl_1" Type="Ft2:EntireDesign" Part="xc7a35tftg256-1" ConstrsSet="constrs_1" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" State="current" Dir="$PRUNDIR/impl_1" SynthRun="synth_1" IncludeInArchive="true" IsChild="false" GenFullBitstream="true" AutoIncrementalDir="main_ov7670_src/utils_1/imports/impl_1" LaunchOptions="-jobs 16 " AutoRQSDir="main_ov7670_src/utils_1/imports/impl_1" ParallelReportGen="true">
       <Strategy Version="1" Minor="2">
         <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2024"/>
         <Step Id="init_design"/>
